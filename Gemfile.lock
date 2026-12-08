@@ -91,7 +91,6 @@ GEM
     connection_pool (2.5.5)
     crass (1.0.9)
     database_cleaner (1.99.0)
-    date (3.6.0)
     deprecate (0.0.1)
     diff-lcs (1.6.2)
     dotenv (2.8.1)
@@ -133,27 +132,14 @@ GEM
     loofah (2.25.2)
       crass (~> 1.0.2)
       nokogiri (>= 1.12.0)
-    mail (2.9.1)
-      logger
+    mail (2.7.1)
       mini_mime (>= 0.1.1)
-      net-imap
-      net-pop
-      net-smtp
     marcel (1.2.1)
     method_source (1.1.0)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (5.26.1)
     multipart-post (2.4.1)
-    net-imap (0.4.25)
-      date
-      net-protocol
-    net-pop (0.1.2)
-      net-protocol
-    net-protocol (0.4.0)
-      timeout
-    net-smtp (0.5.2)
-      net-protocol
     newrelic_rpm (10.10.0)
       logger
     nio4r (2.7.5)
@@ -256,7 +242,6 @@ GEM
       sprockets (>= 3.0.0)
     thor (1.5.0)
     thread_safe (0.3.6)
-    timeout (0.6.1)
     timers (4.3.5)
     tzinfo (1.2.11)
       thread_safe (~> 0.1)
@@ -289,6 +274,7 @@ DEPENDENCIES
   honeybadger (~> 4.12)
   json (< 3.0)
   logstasher
+  mail (= 2.7.1)
   newrelic_rpm
   panoptes-client (~> 0.3)
   pg (= 1.5.9)

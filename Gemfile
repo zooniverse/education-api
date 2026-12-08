@@ -1,6 +1,7 @@
 source 'https://rubygems.org'
 
 gem 'rails', "~> 6.0.0"
+gem 'mail', "2.7.1"
 gem 'rack-cors', "~> 1.0"
 gem 'json', "< 3.0"
 gem 'pg', "1.5.9"
