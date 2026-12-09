@@ -10,6 +10,12 @@ module EducationApi
   class Application < Rails::Application
     attr_accessor :revision
 
+    config.load_defaults 6.0
+    config.autoloader = :zeitwerk
+
+    config.autoload_paths << Rails.root.join('lib')
+    config.eager_load_paths << Rails.root.join('lib')
+
     config.action_controller.permit_all_parameters = true
 
     # Settings in config/environments/* take precedence over those specified here.
